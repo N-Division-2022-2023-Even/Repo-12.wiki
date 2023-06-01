@@ -14,3 +14,6 @@ DOOR ACCESS
 ![image](https://github.com/N-Division-2022-2023-Even/Repo-12/assets/130656698/bd2bd9fa-cb49-43bf-8211-89626ed49b4f)
 ![image](https://github.com/N-Division-2022-2023-Even/Repo-12/assets/130656698/96f0f150-0c2e-45d6-9c3b-a005ed6f238b)
 ![image](https://github.com/N-Division-2022-2023-Even/Repo-12/assets/130656698/a5c77cc2-41d4-4837-8869-d0c6821f2824)
+
+BILL OF MATERIALS
+![image](https://github.com/N-Division-2022-2023-Even/Repo-12/assets/130656698/02c61a87-d3dc-4833-b63b-686d82df043c)
