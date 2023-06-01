@@ -3,6 +3,8 @@ CIRCUIT DIAGRAM
 FLOWCHART
 ![image](https://github.com/N-Division-2022-2023-Even/Repo-12/assets/130656698/2c1fd54d-2ecd-4b74-a073-65b384344ac9)
 ![image](https://github.com/N-Division-2022-2023-Even/Repo-12/assets/130656698/77d3d7bb-18e6-4469-8c4e-84b527082381)
+![image](https://github.com/N-Division-2022-2023-Even/Repo-12/assets/130656698/052fd075-2bc8-4fdb-a27c-10ddb1545172)
+
 
 
 SUBSYSTEM 1: SENSOR UNIT
