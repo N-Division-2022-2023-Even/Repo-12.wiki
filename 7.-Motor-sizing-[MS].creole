@@ -1,4 +1,8 @@
-
+| consummables | length(m) | width(m) | thickness(m) | 
+|--------|------|-----|-------|
+|pinion|-|-|0.026|
+|rack|0.56|0.024|0.024|
+|door|0.030|0.010|0.0010|
 Volume of pinion= pi *r^2 *h 
                 = pi * 1.5 * 1.5 *3 =21.195 cm^3
 Volume of 2 pinions = 2 * volume of one pinion
@@ -26,7 +30,7 @@ volume of door =length *breadth *height
 volume of two doors = 2 * volume of one door
                     = 2 *  165.6
                     = 331.2 cm^3
- mass of door= density * volume
+mass of door= density * volume
             = 135 grams
 mass of two doors = 2 * mass of one door
                   = 2 * 135
