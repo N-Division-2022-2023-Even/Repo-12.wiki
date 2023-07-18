@@ -40,5 +40,6 @@ torque= force * radius
       = 3724 * 15
       =55.86 Nm
 factor of safety= 1.5
-
+maximum torque = 1.5* 55.86
+               =  83.79 Nm
 Selected motor is  60 rpm and  two DC motors of 100 rpm
