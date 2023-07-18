@@ -1,3 +1,4 @@
+
 Volume of pinion= pi *r^2 *h 
                 = pi * 1.5 * 1.5 *3 =21.195 cm^3
 Volume of 2 pinions = 2 * volume of one pinion
